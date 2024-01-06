@@ -12,3 +12,4 @@ Welcome to the SexagenaryCycle1924 wiki!
 - Fully automated comparison of [Wikipedia table](https://en.wikipedia.org/wiki/Chinese_zodiac#Years) against repo's data
 	- Fully automated processing and updating if the table changes
 	- Badge: date of last table comparison
+- There's another 120 years worth of data! [1804-1923](https://en.wikipedia.org/wiki/Sexagenary_cycle#1804–1923)!
